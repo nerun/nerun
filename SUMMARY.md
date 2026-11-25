@@ -40,7 +40,8 @@
 ## 🛠️ Tools
 
 - [CRC-16 checksum](https://github.com/nerun/crc16)
-- [PDF Unlocker](https://github.com/nerun/pdf-unlocker)
+- [PDF Password Buster](https://github.com/nerun/pdf-password-buster) (Rust)
+- [PDF Unlocker](https://github.com/nerun/pdf-unlocker) (Java)
 
 ## 🤖 LLMs
 
