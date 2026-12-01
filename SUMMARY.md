@@ -33,6 +33,7 @@
 ## 🐧 Linux
 
 - [Advanced cp/mv](https://github.com/jarun/advcpmv) (contributor)
+- [Cyberpunk-GRUB-Theme](https://github.com/nerun/Cyberpunk-GRUB-Theme) (fork)
 - [Obsidian theme: soft-paper](https://github.com/nerun/soft-paper)
 - [remastersys](https://github.com/nerun/remastersys) (archived)
 - [tomb](https://github.com/nerun/tomb)
@@ -47,6 +48,7 @@
 
 - [3L2Mark](https://github.com/nerun/3L2Mark) (Local LLM Benchmark suite)
 - [llama.cpp](https://github.com/nerun/llama.cpp)
+- [open-document-skills](https://github.com/nerun/open-document-skills) (fork, branch skill-boundaries is my baby)
 - [Nerun's Imatrix GGUF Quantizer](https://github.com/nerun/imatrix-gguf-quantizer)
 
 ## 🌐 Web
