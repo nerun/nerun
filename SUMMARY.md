@@ -61,4 +61,4 @@
 - [Redmi AX5400 router translator](https://github.com/nerun/redmi-ax5400-translator) (Tampermonkey script)
 - [terminix](https://github.com/nerun/terminix)
 - [tinyfilemanager](https://github.com/nerun/tinyfilemanager)
-- [wp-category-dropdown](https://github.com/nerun/wp-category-dropdown) (Wordpress plugin)
+- [wp-category-dropdown](https://github.com/nerun/wp-category-dropdown) (Wordpress Plugin fork: "Register block on init to fix early textdomain loading notice")
