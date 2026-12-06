@@ -6,9 +6,9 @@
 
 ## 📘 DokuWiki
 
-- [dokuwiki-plugin-avatar](https://github.com/nerun/dokuwiki-plugin-avatar)
+- [dokuwiki-plugin-avatar](https://github.com/nerun/dokuwiki-plugin-avatar) (independent fork)
 - [dokuwiki-plugin-parserfunctions ](https://github.com/nerun/dokuwiki-plugin-parserfunctions)
-- [dokuwiki-plugin-templater](https://github.com/nerun/dokuwiki-plugin-templater)
+- [dokuwiki-plugin-templater](https://github.com/nerun/dokuwiki-plugin-templater) (independent fork)
 
 ## 🎮 Games
 
@@ -22,21 +22,22 @@
 - [sistema2d6](https://github.com/nerun/sistema2d6)
 - [RPG_Doc_Template](https://github.com/nerun/RPG_Doc_Template) (archived)
 - [ose-srd](https://github.com/pedroleone/ose-srd) (contributor; uses gatsby)
-- [ose-srd](https://github.com/nerun/ose-srd) (fork created using mdbook)
+- [ose-srd](https://github.com/nerun/ose-srd) (fork/mirror, but created using mdbook)
 
 ### 🧙 Ultima Online
 
 - [runuo-nerun-distro](https://github.com/nerun/runuo-nerun-distro) (archived)
-- [UOPatchServer](https://github.com/nerun/UOPatchServer) (fork)
-- [WalkUO](https://github.com/nerun/WalkUO) (RunUO fork)
+- [UOPatchServer](https://github.com/nerun/UOPatchServer) (independent fork)
+- [WalkUO](https://github.com/nerun/WalkUO) (RunUO independent fork)
 
 ## 🐧 Linux
 
 - [Advanced cp/mv](https://github.com/jarun/advcpmv) (contributor)
 - [Cyberpunk-GRUB-Theme](https://github.com/nerun/Cyberpunk-GRUB-Theme) (fork)
-- [Obsidian theme: soft-paper](https://github.com/nerun/soft-paper)
+- [Geany](https://github.com/nerun/geany) (fork: "Add support for JSONC file extension")
+- [Obsidian theme: soft-paper](https://github.com/nerun/soft-paper) (fork: branch "custom" is my baby)
 - [remastersys](https://github.com/nerun/remastersys) (archived)
-- [tomb](https://github.com/nerun/tomb)
+- [tomb](https://github.com/nerun/tomb) (fork/copy)
 
 ## 🛠️ Tools
 
@@ -47,8 +48,8 @@
 ## 🤖 LLMs
 
 - [3L2Mark](https://github.com/nerun/3L2Mark) (Local LLM Benchmark suite)
-- [llama.cpp](https://github.com/nerun/llama.cpp)
-- [open-document-skills](https://github.com/nerun/open-document-skills) (fork, branch skill-boundaries is my baby)
+- [llama.cpp](https://github.com/nerun/llama.cpp) (fork/copy)
+- [open-document-skills](https://github.com/nerun/open-document-skills) (fork, branch "skill-boundaries" is my baby)
 - [Nerun's Imatrix GGUF Quantizer](https://github.com/nerun/imatrix-gguf-quantizer)
 
 ## 🌐 Web
